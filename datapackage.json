@@ -1,8 +1,8 @@
 {
-  "bytes": 429278,
-  "count_of_rows": 23905,
+  "bytes": 429512,
+  "count_of_rows": 23918,
   "description": "A variety of temporal granularities for Europe Brent and WTI (West Texas Intermediate) Spot Prices.",
-  "hash": "c3311c0a261e712f8f7b183b15f41eab",
+  "hash": "a0112eab0d0c6f21b8014641643e00c7",
   "keywords": [
     "Oil",
     "Brent",
@@ -22,7 +22,7 @@
   "profile": "data-package",
   "resources": [
     {
-      "bytes": 164153,
+      "bytes": 164243,
       "description": "Europe Brent crude oil spot price, daily observations, in USD per barrel (FOB). Data start: May 1987.",
       "dialect": {
         "caseSensitiveHeader": false,
@@ -35,7 +35,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "bf39076c8e99101e5b7de318dfa0fb2c",
+      "hash": "d8496ea4760eedc1b4d213f4e7dae4bc",
       "name": "brent-daily",
       "path": "data/brent-daily.csv",
       "profile": "tabular-data-resource",
@@ -62,7 +62,7 @@
       }
     },
     {
-      "bytes": 37070,
+      "bytes": 37088,
       "description": "Europe Brent crude oil spot price, weekly averages, in USD per barrel (FOB). The Date is the Friday ending each week. Data start: May 1987.",
       "dialect": {
         "caseSensitiveHeader": false,
@@ -75,7 +75,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "718fdb5634a8210c133f06b4ae125660",
+      "hash": "c78b3d195991f38ffe5e47a338b2182b",
       "name": "brent-week",
       "path": "data/brent-weekly.csv",
       "profile": "tabular-data-resource",
@@ -102,7 +102,7 @@
       }
     },
     {
-      "bytes": 8553,
+      "bytes": 8571,
       "description": "Europe Brent crude oil spot price, monthly averages, in USD per barrel (FOB). The Date is reported as the 15th of each month. Data start: May 1987.",
       "dialect": {
         "caseSensitiveHeader": false,
@@ -115,7 +115,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "a86ca0b7155d75bdfbec3af7f9593fc4",
+      "hash": "da247d45bd7839f4d1591eada10d4fb6",
       "name": "brent-month",
       "path": "data/brent-monthly.csv",
       "profile": "tabular-data-resource",
@@ -182,7 +182,7 @@
       }
     },
     {
-      "bytes": 171330,
+      "bytes": 171402,
       "description": "WTI (West Texas Intermediate) crude oil spot price at Cushing, OK, daily observations, in USD per barrel (FOB). Data start: January 1986.",
       "dialect": {
         "caseSensitiveHeader": false,
@@ -195,7 +195,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "5324bc3aa0735aecbc60894c4b96773a",
+      "hash": "fc5625849b8a37ae6d8a4a61953e4b22",
       "name": "wti-daily",
       "path": "data/wti-daily.csv",
       "profile": "tabular-data-resource",
@@ -222,7 +222,7 @@
       }
     },
     {
-      "bytes": 37923,
+      "bytes": 37941,
       "description": "WTI (West Texas Intermediate) crude oil spot price at Cushing, OK, weekly averages, in USD per barrel (FOB). The Date is the Friday ending each week. Data start: January 1986.",
       "dialect": {
         "caseSensitiveHeader": false,
@@ -235,7 +235,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "87d384547e3218322f82318bb016e2a6",
+      "hash": "2ec0f5498948a6d9227345259e228d5d",
       "name": "wti-week",
       "path": "data/wti-weekly.csv",
       "profile": "tabular-data-resource",
@@ -262,7 +262,7 @@
       }
     },
     {
-      "bytes": 8805,
+      "bytes": 8823,
       "description": "WTI (West Texas Intermediate) crude oil spot price at Cushing, OK, monthly averages, in USD per barrel (FOB). The Date is reported as the 15th of each month. Data start: January 1986.",
       "dialect": {
         "caseSensitiveHeader": false,
@@ -275,7 +275,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "9f27af19a6b268ab5ae7762e1863101b",
+      "hash": "c4a4213f649df23ee86359377cf4a805",
       "name": "wti-month",
       "path": "data/wti-monthly.csv",
       "profile": "tabular-data-resource",
