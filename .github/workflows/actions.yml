@@ -23,6 +23,8 @@ jobs:
     - name: Process Data
       run: |
         python oil_prices_flow.py
+    - uses: datasets/datapressr/.github/actions/data-gate@main
+
     - name: Commit and push files
       run: |
         git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
