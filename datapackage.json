@@ -1,5 +1,4 @@
 {
-  "upkeep": {"mode": "living", "refresh": "weekly", "workflow": ".github/workflows/actions.yml"},
   "bytes": 429512,
   "count_of_rows": 23918,
   "description": "A variety of temporal granularities for Europe Brent and WTI (West Texas Intermediate) Spot Prices.",
