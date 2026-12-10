@@ -1,8 +1,8 @@
 {
-  "bytes": 429512,
-  "count_of_rows": 23918,
+  "bytes": 429730,
+  "count_of_rows": 23930,
   "description": "Daily observations and weekly, monthly and annual averages of Europe Brent and Cushing, Oklahoma WTI crude oil spot prices, in US dollars per barrel (FOB), from the US Energy Information Administration.",
-  "hash": "a0112eab0d0c6f21b8014641643e00c7",
+  "hash": "bc1d9521240a652709d612446fcd6405",
   "keywords": [
     "Oil",
     "Brent",
@@ -22,7 +22,7 @@
   "profile": "data-package",
   "resources": [
     {
-      "bytes": 164243,
+      "bytes": 164335,
       "description": "Europe Brent crude oil spot price, daily observations, in USD per barrel (FOB). Data start: May 1987.",
       "dialect": {
         "caseSensitiveHeader": false,
@@ -35,7 +35,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "d8496ea4760eedc1b4d213f4e7dae4bc",
+      "hash": "8a3d22db44beec6e4d8f1b867df5d73b",
       "name": "brent-daily",
       "path": "data/brent-daily.csv",
       "profile": "tabular-data-resource",
@@ -62,7 +62,7 @@
       }
     },
     {
-      "bytes": 37088,
+      "bytes": 37106,
       "description": "Europe Brent crude oil spot price, weekly averages, in USD per barrel (FOB). The Date is the Friday ending each week. Data start: May 1987.",
       "dialect": {
         "caseSensitiveHeader": false,
@@ -75,7 +75,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "c78b3d195991f38ffe5e47a338b2182b",
+      "hash": "ba8e9d57a5a836eea1a2900800da6091",
       "name": "brent-week",
       "path": "data/brent-weekly.csv",
       "profile": "tabular-data-resource",
@@ -182,7 +182,7 @@
       }
     },
     {
-      "bytes": 171402,
+      "bytes": 171492,
       "description": "WTI (West Texas Intermediate) crude oil spot price at Cushing, OK, daily observations, in USD per barrel (FOB). Data start: January 1986.",
       "dialect": {
         "caseSensitiveHeader": false,
@@ -195,7 +195,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "fc5625849b8a37ae6d8a4a61953e4b22",
+      "hash": "3ce6172188ff00fa8d2f182e2e97a558",
       "name": "wti-daily",
       "path": "data/wti-daily.csv",
       "profile": "tabular-data-resource",
@@ -222,7 +222,7 @@
       }
     },
     {
-      "bytes": 37941,
+      "bytes": 37959,
       "description": "WTI (West Texas Intermediate) crude oil spot price at Cushing, OK, weekly averages, in USD per barrel (FOB). The Date is the Friday ending each week. Data start: January 1986.",
       "dialect": {
         "caseSensitiveHeader": false,
@@ -235,7 +235,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "2ec0f5498948a6d9227345259e228d5d",
+      "hash": "5262fd7ad321f8d077483f631ca28c35",
       "name": "wti-week",
       "path": "data/wti-weekly.csv",
       "profile": "tabular-data-resource",
@@ -384,7 +384,13 @@
       "title": "Annual Cushing, OK WTI Spot Price"
     }
   ],
+  "status": "monitored",
   "title": "Brent and WTI Spot Prices",
+  "upkeep": {
+    "mode": "living",
+    "refresh": "daily",
+    "workflow": ".github/workflows/actions.yml"
+  },
   "views": [
     {
       "description": "Weekly Brent crude spot price in USD per barrel. Major shocks stand out: the 1990 Gulf War spike, the 2008 financial crisis peak ($147), the 2014 OPEC supply glut collapse, the 2020 COVID demand crash, the 2022 Russia-Ukraine war surge, and the 2026 Iran war spike.",
@@ -488,11 +494,5 @@
       "specType": "plot",
       "title": "Brent Crude Oil Price (1987–present)"
     }
-  ],
-  "upkeep": {
-    "mode": "living",
-    "refresh": "daily",
-    "workflow": ".github/workflows/actions.yml"
-  },
-  "status": "monitored"
+  ]
 }
