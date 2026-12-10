@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/oil-prices"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Europe Brent and WTI (Western Texas Intermediate) Spot Prices (Annual/ Monthly/ Weekly/ Daily) from EIA U.S. (Energy Information Administration).
+Daily observations and weekly, monthly and annual averages of Europe Brent and Cushing, Oklahoma WTI crude oil spot prices, in US dollars per barrel (FOB), from the US Energy Information Administration.
 
 ## Data
 

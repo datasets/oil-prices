@@ -41,10 +41,9 @@ OIL_PRICES = Flow(
     add_metadata(
         name="oil-prices",
         title="Brent and WTI Spot Prices",
-        description=(
-            "A variety of temporal granularities for Europe Brent and WTI "
-            "(West Texas Intermediate) Spot Prices."
-        ),
+        description="Daily observations and weekly, monthly and annual averages of Europe Brent and Cushing, Oklahoma WTI crude oil spot prices, in US dollars per barrel (FOB), from the US Energy Information Administration.",
+        upkeep={"mode": "living", "refresh": "daily", "workflow": ".github/workflows/actions.yml"},
+        status="monitored",
         sources=[
             {
                 "name": "Daily Europe Brent Spot Price",

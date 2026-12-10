@@ -1,7 +1,7 @@
 {
   "bytes": 429512,
   "count_of_rows": 23918,
-  "description": "A variety of temporal granularities for Europe Brent and WTI (West Texas Intermediate) Spot Prices.",
+  "description": "Daily observations and weekly, monthly and annual averages of Europe Brent and Cushing, Oklahoma WTI crude oil spot prices, in US dollars per barrel (FOB), from the US Energy Information Administration.",
   "hash": "a0112eab0d0c6f21b8014641643e00c7",
   "keywords": [
     "Oil",
@@ -488,5 +488,11 @@
       "specType": "plot",
       "title": "Brent Crude Oil Price (1987–present)"
     }
-  ]
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "daily",
+    "workflow": ".github/workflows/actions.yml"
+  },
+  "status": "monitored"
 }
