@@ -389,7 +389,8 @@
   "upkeep": {
     "mode": "living",
     "refresh": "daily",
-    "workflow": ".github/workflows/actions.yml"
+    "workflow": ".github/workflows/actions.yml",
+    "maxLagDays": 12
   },
   "views": [
     {

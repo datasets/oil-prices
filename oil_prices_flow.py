@@ -42,7 +42,9 @@ OIL_PRICES = Flow(
         name="oil-prices",
         title="Brent and WTI Spot Prices",
         description="Daily observations and weekly, monthly and annual averages of Europe Brent and Cushing, Oklahoma WTI crude oil spot prices, in US dollars per barrel (FOB), from the US Energy Information Administration.",
-        upkeep={"mode": "living", "refresh": "daily", "workflow": ".github/workflows/actions.yml"},
+        upkeep={"mode": "living", "refresh": "daily", "workflow": ".github/workflows/actions.yml",
+                # EIA posts the daily prices once a week: data/ can sit unchanged for a week or more.
+                "maxLagDays": 12},
         status="monitored",
         sources=[
             {
