@@ -2,7 +2,7 @@
   "bytes": 429730,
   "count_of_rows": 23930,
   "description": "Daily observations and weekly, monthly and annual averages of Europe Brent and Cushing, Oklahoma WTI crude oil spot prices, in US dollars per barrel (FOB), from the US Energy Information Administration.",
-  "hash": "bc1d9521240a652709d612446fcd6405",
+  "hash": "ff8c65e35e03324892d8907ee89cee18",
   "keywords": [
     "Oil",
     "Brent",
@@ -387,10 +387,10 @@
   "status": "monitored",
   "title": "Brent and WTI Spot Prices",
   "upkeep": {
+    "maxLagDays": 12,
     "mode": "living",
     "refresh": "daily",
-    "workflow": ".github/workflows/actions.yml",
-    "maxLagDays": 12
+    "workflow": ".github/workflows/actions.yml"
   },
   "views": [
     {
