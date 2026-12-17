@@ -100,7 +100,7 @@ OIL_PRICES = Flow(
             {
                 "name": "brent-price-history",
                 "title": "Brent Crude Oil Price (1987–present)",
-                "description": "Weekly Brent crude spot price in USD per barrel. Major shocks stand out: the 1990 Gulf War spike, the 2008 financial crisis peak ($147), the 2014 OPEC supply glut collapse, the 2020 COVID demand crash, the 2022 Russia-Ukraine war surge, and the 2026 Iran war spike.",
+                "description": "Weekly Brent crude spot price in USD per barrel. Major shocks stand out: the 1990 Gulf War spike, the 2008 oil-price peak (about $141) and financial-crisis collapse, the 2014 global supply glut, the 2020 COVID demand crash, the 2022 Russia-Ukraine war surge, and the 2026 Iran war spike.",
                 "resources": ["brent-week"],
                 "specType": "plot",
                 "spec": {
@@ -108,7 +108,7 @@ OIL_PRICES = Flow(
                     "height": 400,
                     "marginLeft": 60,
                     "x": {"label": None},
-                    "y": {"label": "Price (USD per barrel)", "tickFormat": "$,.0f", "grid": True},
+                    "y": {"label": "Price (USD per barrel)", "tickFormat": "$,.0f", "grid": True, "domain": [0, 160]},
                     "marks": [
                         {
                             "type": "ruleX",
@@ -124,18 +124,26 @@ OIL_PRICES = Flow(
                             "x": "Date", "y": "Price",
                             "stroke": "#be123c", "strokeWidth": 1.5, "tip": True,
                         },
+                        # Event labels staggered in height so they stay legible at phone width
                         {
                             "type": "text",
                             "staticData": [
-                                {"x": "1990-08-01", "y": 130, "label": "Gulf War"},
-                                {"x": "2008-07-01", "y": 130, "label": "$147 peak"},
-                                {"x": "2014-11-01", "y": 130, "label": "OPEC glut"},
-                                {"x": "2020-04-01", "y": 130, "label": "COVID"},
-                                {"x": "2022-03-01", "y": 130, "label": "Russia-Ukraine"},
-                                {"x": "2026-02-28", "y": 130, "label": "Iran war"},
+                                {"x": "1990-08-01", "y": 135, "label": "Gulf War"},
+                                {"x": "2014-11-01", "y": 145, "label": "Supply glut"},
                             ],
                             "x": "x", "y": "y", "text": "label",
-                            "fill": "#6b7280", "fontSize": 10, "textAnchor": "start", "rotate": -45,
+                            "fill": "#6b7280", "fontSize": 10, "textAnchor": "start", "dx": 3,
+                        },
+                        {
+                            "type": "text",
+                            "staticData": [
+                                {"x": "2008-07-01", "y": 145, "label": "$141 peak"},
+                                {"x": "2020-04-01", "y": 125, "label": "COVID"},
+                                {"x": "2022-03-01", "y": 135, "label": "Ukraine war"},
+                                {"x": "2026-02-28", "y": 155, "label": "Iran war"},
+                            ],
+                            "x": "x", "y": "y", "text": "label",
+                            "fill": "#6b7280", "fontSize": 10, "textAnchor": "end", "dx": -3,
                         },
                     ],
                 },
