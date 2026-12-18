@@ -41,7 +41,7 @@ OIL_PRICES = Flow(
     add_metadata(
         name="oil-prices",
         title="Brent and WTI Spot Prices",
-        description="Daily observations and weekly, monthly and annual averages of Europe Brent and Cushing, Oklahoma WTI crude oil spot prices, in US dollars per barrel (FOB), from the US Energy Information Administration.",
+        description="Brent crude was $83 a barrel in mid-December 2026; since 1987 it has ranged from $9 (December 1998) to $144 (July 2008). Daily, weekly, monthly and annual Brent and WTI spot prices in US dollars per barrel, from the US Energy Information Administration.",
         upkeep={"mode": "living", "refresh": "daily", "workflow": ".github/workflows/actions.yml",
                 # EIA posts the daily prices once a week: data/ can sit unchanged for a week or more.
                 "maxLagDays": 12},
@@ -122,7 +122,7 @@ OIL_PRICES = Flow(
                         {
                             "type": "line",
                             "x": "Date", "y": "Price",
-                            "stroke": "#be123c", "strokeWidth": 1.5, "tip": True,
+                            "stroke": "#111827", "strokeWidth": 1.5, "tip": True,
                         },
                         # Event labels staggered in height so they stay legible at phone width
                         {
