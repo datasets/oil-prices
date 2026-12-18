@@ -509,7 +509,8 @@
         }
       },
       "specType": "plot",
-      "title": "Brent Crude Oil Price (1987–present)"
+      "title": "Brent crude has ranged from $9 to $141 a barrel since 1987",
+      "description": "Weekly Brent spot price in US dollars per barrel."
     }
   ]
 }
