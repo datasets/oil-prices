@@ -1,7 +1,7 @@
 {
   "bytes": 429942,
   "count_of_rows": 23942,
-  "description": "Daily observations and weekly, monthly and annual averages of Europe Brent and Cushing, Oklahoma WTI crude oil spot prices, in US dollars per barrel (FOB), from the US Energy Information Administration.",
+  "description": "Brent crude was $83 a barrel in mid-December 2026; since 1987 it has ranged from $9 (December 1998) to $144 (July 2008). Daily, weekly, monthly and annual Brent and WTI spot prices in US dollars per barrel, from the US Energy Information Administration.",
   "hash": "97d243d99774363496a1909cba9145ef",
   "keywords": [
     "Oil",
@@ -394,7 +394,7 @@
   },
   "views": [
     {
-      "description": "Weekly Brent crude spot price in USD per barrel. Major shocks stand out: the 1990 Gulf War spike, the 2008 oil-price peak (about $141) and financial-crisis collapse, the 2014 global supply glut, the 2020 COVID demand crash, the 2022 Russia-Ukraine war surge, and the 2026 Iran war spike.",
+      "description": "Weekly Brent spot price in US dollars per barrel.",
       "name": "brent-price-history",
       "resources": [
         "brent-week"
@@ -433,7 +433,7 @@
             "x": "x"
           },
           {
-            "stroke": "#be123c",
+            "stroke": "#111827",
             "strokeWidth": 1.5,
             "tip": true,
             "type": "line",
@@ -509,8 +509,7 @@
         }
       },
       "specType": "plot",
-      "title": "Brent crude has ranged from $9 to $141 a barrel since 1987",
-      "description": "Weekly Brent spot price in US dollars per barrel."
+      "title": "Brent crude has ranged from $9 to $141 a barrel since 1987"
     }
   ]
 }
