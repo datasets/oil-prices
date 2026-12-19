@@ -4,6 +4,10 @@ from dataflows import (
     validate,
 )
 from dataflows import add_metadata, dump_to_path, load, set_type, printer
+import tabulator.config
+
+# tabulator's default User-Agent is an old Chrome string, which EIA now answers with 403; use the house one.
+tabulator.config.HTTP_HEADERS = {"User-Agent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)"}
 
 
 _RESOURCE_META = [
@@ -99,8 +103,8 @@ OIL_PRICES = Flow(
         views=[
             {
                 "name": "brent-price-history",
-                "title": "Brent Crude Oil Price (1987–present)",
-                "description": "Weekly Brent crude spot price in USD per barrel. Major shocks stand out: the 1990 Gulf War spike, the 2008 oil-price peak (about $141) and financial-crisis collapse, the 2014 global supply glut, the 2020 COVID demand crash, the 2022 Russia-Ukraine war surge, and the 2026 Iran war spike.",
+                "title": "Brent crude has ranged from $9 to $141 a barrel since 1987",
+                "description": "Weekly Brent spot price in US dollars per barrel.",
                 "resources": ["brent-week"],
                 "specType": "plot",
                 "spec": {
