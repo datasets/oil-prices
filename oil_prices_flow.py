@@ -103,7 +103,7 @@ OIL_PRICES = Flow(
         views=[
             {
                 "name": "brent-price-history",
-                "title": "Brent crude has ranged from $9 to $141 a barrel since 1987",
+                "title": "Brent crude has swung between $9 and $144 a barrel since 1987",
                 "description": "Weekly Brent spot price in US dollars per barrel.",
                 "resources": ["brent-week"],
                 "specType": "plot",
@@ -141,7 +141,7 @@ OIL_PRICES = Flow(
                         {
                             "type": "text",
                             "staticData": [
-                                {"x": "2008-07-01", "y": 145, "label": "$141 peak"},
+                                {"x": "2008-07-01", "y": 145, "label": "$141 weekly peak"},
                                 {"x": "2020-04-01", "y": 125, "label": "COVID"},
                                 {"x": "2022-03-01", "y": 135, "label": "Ukraine war"},
                                 {"x": "2026-02-28", "y": 155, "label": "Iran war"},

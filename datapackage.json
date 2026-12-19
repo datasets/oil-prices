@@ -468,7 +468,7 @@
             "fontSize": 10,
             "staticData": [
               {
-                "label": "$141 peak",
+                "label": "$141 weekly peak",
                 "x": "2008-07-01",
                 "y": 145
               },
@@ -509,7 +509,7 @@
         }
       },
       "specType": "plot",
-      "title": "Brent crude has ranged from $9 to $141 a barrel since 1987"
+      "title": "Brent crude has swung between $9 and $144 a barrel since 1987"
     }
   ]
 }
