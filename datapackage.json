@@ -1,7 +1,7 @@
 {
   "bytes": 459652,
   "count_of_rows": 25611,
-  "description": "Brent crude was $83 a barrel in mid-December 2026; since 1987 it has ranged from $9 (December 1998) to $144 (July 2008). Daily, weekly, monthly and annual Brent and WTI spot prices in US dollars per barrel, from the US Energy Information Administration.",
+  "description": "Brent crude went from $61 a barrel in January 2026 to $138 in April, the most since 2008, and was $93 on 22 December. Daily, weekly, monthly and annual Brent and WTI spot prices in US dollars per barrel, from the US Energy Information Administration.",
   "hash": "431e37065f1440cabdab53184268086c",
   "keywords": [
     "Oil",
@@ -394,7 +394,7 @@
   },
   "views": [
     {
-      "description": "Weekly Brent spot price in US dollars per barrel.",
+      "description": "Weekly average of the Brent spot price, US dollars per barrel, not adjusted for inflation, so its peaks are a little below the daily ones. By day it has ranged from $9 in December 1998 to $144 in July 2008. It cost $61 on 7 January 2026, $138 on 7 April and $93 on 22 December.",
       "name": "brent-price-history",
       "resources": [
         "brent-week"
@@ -509,7 +509,7 @@
         }
       },
       "specType": "plot",
-      "title": "Brent crude has swung between $9 and $144 a barrel since 1987"
+      "title": "In April 2026 Brent crude reached $138 a barrel, the most since 2008"
     }
   ]
 }
