@@ -394,10 +394,10 @@
   },
   "views": [
     {
-      "description": "Weekly average of the Brent spot price, US dollars per barrel, not adjusted for inflation, so its peaks are a little below the daily ones. By day it has ranged from $9 in December 1998 to $144 in July 2008. It cost $61 on 7 January 2026, $138 on 7 April and $93 on 22 December.",
+      "description": "Brent spot price each trading day, US dollars per barrel, not adjusted for inflation. It has ranged from $9 in December 1998 to $144 in July 2008. It cost $61 on 7 January 2026, $138 on 7 April and $93 on 22 December.",
       "name": "brent-price-history",
       "resources": [
-        "brent-week"
+        "brent-daily"
       ],
       "spec": {
         "dateFields": [
@@ -468,7 +468,7 @@
             "fontSize": 10,
             "staticData": [
               {
-                "label": "$141 weekly peak",
+                "label": "July 2008: $144",
                 "x": "2008-07-01",
                 "y": 145
               },

@@ -67,7 +67,7 @@ OIL_PRICES = Flow(
     add_metadata(
         name="oil-prices",
         title="Brent and WTI Spot Prices",
-        description="Brent crude was $83 a barrel in mid-December 2026; since 1987 it has ranged from $9 (December 1998) to $144 (July 2008). Daily, weekly, monthly and annual Brent and WTI spot prices in US dollars per barrel, from the US Energy Information Administration.",
+        description="Brent crude went from $61 a barrel in January 2026 to $138 in April, the most since 2008, and was $93 on 22 December. Daily, weekly, monthly and annual Brent and WTI spot prices in US dollars per barrel, from the US Energy Information Administration.",
         upkeep={"mode": "living", "refresh": "daily", "workflow": ".github/workflows/actions.yml",
                 # EIA posts the daily prices once a week: data/ can sit unchanged for a week or more.
                 "maxLagDays": 12},
@@ -125,9 +125,9 @@ OIL_PRICES = Flow(
         views=[
             {
                 "name": "brent-price-history",
-                "title": "Brent crude has swung between $9 and $144 a barrel since 1987",
-                "description": "Weekly Brent spot price in US dollars per barrel.",
-                "resources": ["brent-week"],
+                "title": "In April 2026 Brent crude reached $138 a barrel, the most since 2008",
+                "description": "Brent spot price each trading day, US dollars per barrel, not adjusted for inflation. It has ranged from $9 in December 1998 to $144 in July 2008. It cost $61 on 7 January 2026, $138 on 7 April and $93 on 22 December.",
+                "resources": ["brent-daily"],
                 "specType": "plot",
                 "spec": {
                     "dateFields": ["Date"],
@@ -163,7 +163,7 @@ OIL_PRICES = Flow(
                         {
                             "type": "text",
                             "staticData": [
-                                {"x": "2008-07-01", "y": 145, "label": "$141 weekly peak"},
+                                {"x": "2008-07-01", "y": 145, "label": "July 2008: $144"},
                                 {"x": "2020-04-01", "y": 125, "label": "COVID"},
                                 {"x": "2022-03-01", "y": 135, "label": "Ukraine war"},
                                 {"x": "2026-02-28", "y": 155, "label": "Iran war"},
