@@ -1,3 +1,7 @@
+import csv
+import datetime
+from decimal import Decimal
+
 from dataflows import (
     Flow,
     PackageWrapper,
@@ -39,6 +43,24 @@ def filter_out_empty_rows(rows):
     for row in rows:
         if row["Date"]:
             yield row
+
+
+def restore_missing_rows(rows):
+    """Put back days and weeks that EIA's downloads have lacked since 17 September 2026.
+
+    That day's download was short of 1,657 older daily and weekly prices (1986 to 2015), though EIA's own
+    monthly averages still include them. The archive file holds them as EIA published them up to
+    11 September 2026. A row is added only while the download lacks its date, so EIA's figures always win.
+    """
+    with open("archive/rows-missing-since-2026-09-17.csv", newline="") as f:
+        saved = [r for r in csv.DictReader(f) if r["resource"] == rows.res.name]
+    if not saved:
+        yield from rows
+        return
+    merged = {datetime.date.fromisoformat(r["Date"]): {"Date": datetime.date.fromisoformat(r["Date"]), "Price": Decimal(r["Price"])} for r in saved}
+    merged.update({row["Date"]: row for row in rows if row["Date"]})
+    for date in sorted(merged):
+        yield merged[date]
 
 
 OIL_PRICES = Flow(
@@ -221,6 +243,7 @@ OIL_PRICES = Flow(
              description="Reported as June 30 of the year in YYYY-MM-DD format; represents the annual average period."),
     set_type("Price", resources=None, type="number",
              description="Spot price in US dollars per barrel (FOB)."),
+    restore_missing_rows,
     validate(),
     printer(),
     filter_out_empty_rows,

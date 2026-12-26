@@ -18,6 +18,10 @@ The date field follows different conventions depending on granularity:
 - **Monthly**: the 15th of the month (e.g. `1987-05-15` represents the May 1987 average).
 - **Annual**: June 30 of the year (e.g. `1987-06-30` represents the 1987 annual average).
 
+### Restored rows
+
+Since 17 September 2026 the daily and weekly files we get from the EIA have been short of about 1,650 older prices, from 1986 to 2015 (890 Brent days, 743 WTI days and 24 weeks). The EIA's own monthly averages still match the full set, so we keep those rows, as the EIA published them up to 11 September 2026. They are listed in `archive/rows-missing-since-2026-09-17.csv`.
+
 ### Definitions
 
 #### Brent
