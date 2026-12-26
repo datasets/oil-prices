@@ -12,6 +12,10 @@ Brent crude went from $61 a barrel in January 2026 to $138 in April, and was $93
 
 These prices are not adjusted for inflation. Figures quoted are as of 22 December 2026.
 
+## Stories from this data
+
+- [WTI Went Negative. Brent Didn't.](https://datahub.io/datapressr/wti-went-negative): On 20 April 2020 the WTI spot price was -$36.98 a barrel, the only negative value in Brent and WTI prices going back to 1986.
+
 ## Data
 
 This series is available through the EIA open data API
