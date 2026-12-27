@@ -394,122 +394,328 @@
   },
   "views": [
     {
-      "description": "Brent spot price each trading day, US dollars per barrel, not adjusted for inflation. It has ranged from $9 in December 1998 to $144 in July 2008. It cost $61 on 7 January 2026, $138 on 7 April and $93 on 22 December.",
       "name": "brent-price-history",
+      "title": "In April 2026 Brent crude reached $138 a barrel, the most since 2008",
+      "description": "Brent spot price each trading day, US dollars per barrel, not adjusted for inflation. It has ranged from $9 in December 1998 to $144 in July 2008. It cost $61 on 7 January 2026, $138 on 7 April and $93 on 22 December.",
       "resources": [
         "brent-daily"
       ],
+      "specType": "vega-lite",
       "spec": {
-        "dateFields": [
-          "Date"
-        ],
+        "width": "container",
         "height": 400,
-        "marginLeft": 60,
-        "marks": [
+        "config": {
+          "view": {
+            "stroke": null
+          },
+          "axis": {
+            "labelFontSize": 12,
+            "titleFontSize": 12,
+            "titleFontWeight": "normal",
+            "labelColor": "#4b5563",
+            "titleColor": "#4b5563",
+            "gridColor": "#e5e7eb",
+            "domainColor": "#d1d5db",
+            "tickColor": "#d1d5db"
+          }
+        },
+        "transform": [
           {
-            "staticData": [
-              {
-                "x": "1990-08-01"
-              },
-              {
-                "x": "2008-07-01"
-              },
-              {
-                "x": "2014-11-01"
-              },
-              {
-                "x": "2020-04-01"
-              },
-              {
-                "x": "2022-03-01"
-              },
-              {
-                "x": "2026-02-28"
-              }
-            ],
-            "stroke": "#e5e7eb",
-            "tip": false,
-            "type": "ruleX",
-            "x": "x"
+            "calculate": "toDate(datum.Date)",
+            "as": "d"
           },
           {
-            "stroke": "#111827",
-            "strokeWidth": 1.5,
-            "tip": true,
-            "type": "line",
-            "x": "Date",
-            "y": "Price"
+            "calculate": "toNumber(datum.Price)",
+            "as": "p"
           },
           {
-            "dx": 3,
-            "fill": "#6b7280",
-            "fontSize": 10,
-            "staticData": [
-              {
-                "label": "Gulf War",
-                "x": "1990-08-01",
-                "y": 135
-              },
-              {
-                "label": "Supply glut",
-                "x": "2014-11-01",
-                "y": 145
-              }
-            ],
-            "text": "label",
-            "textAnchor": "start",
-            "type": "text",
-            "x": "x",
-            "y": "y"
-          },
-          {
-            "dx": -3,
-            "fill": "#6b7280",
-            "fontSize": 10,
-            "staticData": [
-              {
-                "label": "July 2008: $144",
-                "x": "2008-07-01",
-                "y": 145
-              },
-              {
-                "label": "COVID",
-                "x": "2020-04-01",
-                "y": 125
-              },
-              {
-                "label": "Ukraine war",
-                "x": "2022-03-01",
-                "y": 135
-              },
-              {
-                "label": "Iran war",
-                "x": "2026-02-28",
-                "y": 155
-              }
-            ],
-            "text": "label",
-            "textAnchor": "end",
-            "type": "text",
-            "x": "x",
-            "y": "y"
+            "calculate": "year(datum.d) >= 2026 ? '2026' : 'before'",
+            "as": "now"
           }
         ],
-        "x": {
-          "label": null
-        },
-        "y": {
-          "domain": [
-            0,
-            160
-          ],
-          "grid": true,
-          "label": "Price (USD per barrel)",
-          "tickFormat": "$,.0f"
-        }
-      },
-      "specType": "plot",
-      "title": "In April 2026 Brent crude reached $138 a barrel, the most since 2008"
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "strokeWidth": 1.4
+            },
+            "encoding": {
+              "x": {
+                "field": "d",
+                "type": "temporal",
+                "axis": {
+                  "title": null,
+                  "format": "%Y",
+                  "grid": false,
+                  "tickCount": {
+                    "expr": "width < 450 ? 4 : 8"
+                  },
+                  "labelOverlap": true
+                }
+              },
+              "y": {
+                "field": "p",
+                "type": "quantitative",
+                "axis": {
+                  "title": null,
+                  "tickCount": 5,
+                  "format": "$,.0f"
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    165
+                  ],
+                  "nice": false
+                }
+              },
+              "color": {
+                "field": "now",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "before",
+                    "2026"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#f97316"
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "d",
+                  "type": "temporal",
+                  "format": "%d %b %Y",
+                  "title": "Date"
+                },
+                {
+                  "field": "p",
+                  "type": "quantitative",
+                  "format": "$.2f",
+                  "title": "Price"
+                }
+              ]
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "d": "1990-10-01",
+                  "p": 43,
+                  "t": "Gulf War",
+                  "a": "center"
+                }
+              ]
+            },
+            "transform": [
+              {
+                "calculate": "toDate(datum.d)",
+                "as": "d"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "center",
+              "fontSize": 12,
+              "color": "#4b5563",
+              "fontWeight": 400,
+              "lineHeight": 14,
+              "baseline": "line-bottom",
+              "dy": 0,
+              "dx": 0
+            },
+            "encoding": {
+              "x": {
+                "field": "d",
+                "type": "temporal"
+              },
+              "y": {
+                "field": "p",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "t"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "d": "2008-07-03",
+                  "p": 145,
+                  "t": "July 2008: $144",
+                  "a": "center"
+                }
+              ]
+            },
+            "transform": [
+              {
+                "calculate": "toDate(datum.d)",
+                "as": "d"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "center",
+              "fontSize": 12,
+              "color": "#111827",
+              "fontWeight": 600,
+              "lineHeight": 14,
+              "baseline": "line-bottom",
+              "dy": 0,
+              "dx": 0
+            },
+            "encoding": {
+              "x": {
+                "field": "d",
+                "type": "temporal"
+              },
+              "y": {
+                "field": "p",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "t"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "d": "2020-04-21",
+                  "p": 2,
+                  "t": "Covid: $9",
+                  "a": "right",
+                  "dx": -6
+                }
+              ]
+            },
+            "transform": [
+              {
+                "calculate": "toDate(datum.d)",
+                "as": "d"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "fontSize": 12,
+              "color": "#4b5563",
+              "fontWeight": 400,
+              "lineHeight": 14,
+              "baseline": "line-bottom",
+              "dy": 0,
+              "dx": -6
+            },
+            "encoding": {
+              "x": {
+                "field": "d",
+                "type": "temporal"
+              },
+              "y": {
+                "field": "p",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "t"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "d": "2022-02-20",
+                  "p": 128,
+                  "t": "Ukraine war",
+                  "a": "right"
+                }
+              ]
+            },
+            "transform": [
+              {
+                "calculate": "toDate(datum.d)",
+                "as": "d"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "fontSize": 12,
+              "color": "#4b5563",
+              "fontWeight": 400,
+              "lineHeight": 14,
+              "baseline": "line-bottom",
+              "dy": 0,
+              "dx": 0
+            },
+            "encoding": {
+              "x": {
+                "field": "d",
+                "type": "temporal"
+              },
+              "y": {
+                "field": "p",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "t"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "d": "2026-12-22",
+                  "p": 142,
+                  "t": [
+                    "Iran war",
+                    "Apr 2026: $138"
+                  ],
+                  "a": "right"
+                }
+              ]
+            },
+            "transform": [
+              {
+                "calculate": "toDate(datum.d)",
+                "as": "d"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "fontSize": 12,
+              "color": "#f97316",
+              "fontWeight": 600,
+              "lineHeight": 14,
+              "baseline": "bottom",
+              "dy": -16,
+              "dx": 0
+            },
+            "encoding": {
+              "x": {
+                "field": "d",
+                "type": "temporal"
+              },
+              "y": {
+                "field": "p",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "t"
+              }
+            }
+          }
+        ]
+      }
     }
   ]
 }
