@@ -1,8 +1,8 @@
 {
-  "bytes": 459652,
-  "count_of_rows": 25611,
+  "bytes": 459813,
+  "count_of_rows": 25620,
   "description": "Brent crude went from $61 a barrel in January 2026 to $138 in April, the most since 2008, and was $93 on 22 December. Daily, weekly, monthly and annual Brent and WTI spot prices in US dollars per barrel, from the US Energy Information Administration.",
-  "hash": "44d09a1b2a53a33e66cf1887d0346e1f",
+  "hash": "f303cee1c8b3a0017e2503afdc821d37",
   "keywords": [
     "Oil",
     "Brent",
@@ -22,7 +22,7 @@
   "profile": "data-package",
   "resources": [
     {
-      "bytes": 180320,
+      "bytes": 180374,
       "description": "Europe Brent crude oil spot price, daily observations, in USD per barrel (FOB). Data start: May 1987.",
       "dialect": {
         "caseSensitiveHeader": false,
@@ -35,7 +35,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "606039ae9de8961ea7dd913f4f8a077e",
+      "hash": "0a959cd6877159cb0d6c0604cb8160ad",
       "name": "brent-daily",
       "path": "data/brent-daily.csv",
       "profile": "tabular-data-resource",
@@ -62,7 +62,7 @@
       }
     },
     {
-      "bytes": 37194,
+      "bytes": 37212,
       "description": "Europe Brent crude oil spot price, weekly averages, in USD per barrel (FOB). The Date is the Friday ending each week. Data start: May 1987.",
       "dialect": {
         "caseSensitiveHeader": false,
@@ -75,7 +75,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "52debc74d7b94d14e4e0cb4684d00061",
+      "hash": "b363a3081a40a7c6068a4c925ad6f87f",
       "name": "brent-week",
       "path": "data/brent-weekly.csv",
       "profile": "tabular-data-resource",
@@ -182,7 +182,7 @@
       }
     },
     {
-      "bytes": 184933,
+      "bytes": 185004,
       "description": "WTI (West Texas Intermediate) crude oil spot price at Cushing, OK, daily observations, in USD per barrel (FOB). Data start: January 1986.",
       "dialect": {
         "caseSensitiveHeader": false,
@@ -195,7 +195,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "feca3b69da701ccd7eb2eac0282fe40a",
+      "hash": "17757dc248d1d40c75db422ac031a807",
       "name": "wti-daily",
       "path": "data/wti-daily.csv",
       "profile": "tabular-data-resource",
@@ -222,7 +222,7 @@
       }
     },
     {
-      "bytes": 38367,
+      "bytes": 38385,
       "description": "WTI (West Texas Intermediate) crude oil spot price at Cushing, OK, weekly averages, in USD per barrel (FOB). The Date is the Friday ending each week. Data start: January 1986.",
       "dialect": {
         "caseSensitiveHeader": false,
@@ -235,7 +235,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "3bbfe91d32ea0e196f782db0fbfb03cb",
+      "hash": "bfc196b7935b5b9f208c9976238b6d8d",
       "name": "wti-week",
       "path": "data/wti-weekly.csv",
       "profile": "tabular-data-resource",
