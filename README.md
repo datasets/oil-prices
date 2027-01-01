@@ -14,6 +14,7 @@ These prices are not adjusted for inflation. Figures quoted are as of 22 Decembe
 
 ## Stories from this data
 
+- [Who still buys Russia's oil and gas?](https://datahub.io/blog/who-buys-russian-oil): Europe paid Russia €184 billion for fuel in 2022, the year Russia invaded Ukraine, then mostly stopped. Nobody made up the difference. So why did Russia's income go up again in 2026?
 - [WTI Went Negative. Brent Didn't.](https://datahub.io/datapressr/wti-went-negative): On 20 April 2020 the WTI spot price was -$36.98 a barrel, the only negative value in Brent and WTI prices going back to 1986.
 
 ## Data
